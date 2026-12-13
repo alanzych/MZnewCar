@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <title>The Next Car</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="vehicles.js"></script>
+  <script defer src="journal-seed.js"></script>
+  <script defer src="research-log.js"></script>
+  <script defer src="cabin-photos.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="shell masthead">
+      <a class="brand" href="#shortlist">The Next Car</a>
+      <nav aria-label="Main">
+        <a href="#shortlist" data-nav="shortlist">Shortlist</a>
+        <a href="#compare" data-nav="compare">Compare</a>
+        <a href="#journal" data-nav="journal">Journal</a>
+        <a href="#log" data-nav="log" aria-label="Research log">Log</a>
+        <a href="#cost" data-nav="cost">Cost to change</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="shell" tabindex="-1"></main>
+  <footer class="shell footer"><span>Journal and shortlist save in this browser.</span><a href="#sources">Research and sources</a></footer>
+  <div class="sr-only" id="announce" role="status"></div>
+  <dialog id="cabin-viewer" aria-labelledby="cabin-photo-title">
+    <div class="cabin-viewer-head">
+      <h2 id="cabin-photo-title"></h2>
+      <button class="button outline" type="button" data-close-photo autofocus>Close</button>
+    </div>
+    <img id="cabin-photo-image" alt="">
+    <div class="cabin-viewer-foot">
+      <p id="cabin-photo-description"></p>
+      <a class="fine" id="cabin-photo-source">Photo source</a>
+      <div class="cabin-viewer-navigation">
+        <button class="button outline" type="button" data-previous-photo>Previous</button>
+        <span id="cabin-photo-counter" aria-live="polite"></span>
+        <button class="button outline" type="button" data-next-photo>Next</button>
+      </div>
+    </div>
+  </dialog>
+  <noscript>This guide needs JavaScript for vehicle comparisons, the journal and the calculator.</noscript>
+</body>
+</html>
